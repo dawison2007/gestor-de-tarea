@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Tareas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gestor de Tareas</h1>
+        <div class="add-task-form">
+            <input type="text" id="taskTitle" placeholder="Título de la tarea" required>
+            <input type="date" id="taskDate" required>
+            <textarea id="taskDescription" placeholder="Descripción (opcional)" rows="2"></textarea>
+            <button onclick="addTask()">Agregar Tarea</button>
+        </div>
+        <div class="kanban-board" id="kanbanBoard">
+            <div class="column" id="todo" ondrop="drop(event)" ondragover="allowDrop(event)" ondragenter="dragEnter(event)" ondragleave="dragLeave(event)">
+                <h2>Por Hacer</h2>
+            </div>
+            <div class="column" id="inProgress" ondrop="drop(event)" ondragover="allowDrop(event)" ondragenter="dragEnter(event)" ondragleave="dragLeave(event)">
+                <h2>En Progreso</h2>
+            </div>
+            <div class="column" id="done" ondrop="drop(event)" ondragover="allowDrop(event)" ondragenter="dragEnter(event)" ondragleave="dragLeave(event)">
+                <h2>Hecho</h2>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

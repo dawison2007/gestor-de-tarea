@@ -1,0 +1,98 @@
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .add-task-form {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .add-task-form input, .add-task-form select, .add-task-form textarea {
+            margin: 5px;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        .add-task-form button {
+            background: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .kanban-board {
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+        }
+        .column {
+            background: white;
+            min-width: 300px;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .column h2 {
+            margin-top: 0;
+            color: #333;
+        }
+        .task {
+            background: #e3f2fd;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 4px;
+            cursor: move;
+            border-left: 4px solid #2196F3;
+        }
+        .task:hover {
+            background: #bbdefb;
+        }
+        .task-details {
+            margin-top: 10px;
+            font-size: 0.9em;
+            color: #666;
+        }
+        .comments {
+            margin-top: 10px;
+            padding: 10px;
+            background: #f9f9f9;
+            border-radius: 4px;
+        }
+        .comment {
+            margin: 5px 0;
+            padding: 5px;
+            background: white;
+            border-radius: 2px;
+        }
+        .add-comment {
+            width: 100%;
+            margin-top: 5px;
+        }
+        .add-comment button {
+            background: #2196F3;
+            color: white;
+            padding: 5px 10px;
+            border: none;
+            border-radius: 2px;
+            cursor: pointer;
+        }
+        /* Drag & Drop Styles */
+        .task.dragging {
+            opacity: 0.5;
+        }
+        .column.over {
+            background: #f0f8ff;
+        }
